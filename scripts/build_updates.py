@@ -9,6 +9,7 @@ import json, re, xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 SITE = 'https://sayonpramanik.github.io'
 TEMPLATE = (ROOT / 'templates/page.html').read_text()
+MASTHEAD = (ROOT / 'templates/masthead.html').read_text()
 
 def link(url, label):
     if not (url.startswith('/') and not url.startswith('//') or url.startswith('https://')):
@@ -16,7 +17,7 @@ def link(url, label):
     return f'<a href="{esc(url, quote=True)}">{esc(label)}</a>'
 
 def render(path, title, description, body, schema, article=False):
-    html = TEMPLATE
+    html = TEMPLATE.replace('{{MASTHEAD}}', MASTHEAD)
     for key, value in {'TITLE':esc(title), 'DESCRIPTION':esc(description, quote=True), 'URL':SITE+path, 'BODY':body,
                        'STRUCTURED_DATA':'<script type="application/ld+json">'+json.dumps({'@context':'https://schema.org', **schema},ensure_ascii=False).replace('<','\\u003c')+'</script>'}.items():
         html = html.replace('{{'+key+'}}', value)

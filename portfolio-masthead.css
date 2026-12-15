@@ -1,0 +1,15 @@
+/* Shared by current and archived portfolio pages. */
+#portfolio-masthead {border-bottom:1px solid #d3dde3;background:#fcfcfb;color:#202b33;position:relative;z-index:20;overflow:visible}
+#portfolio-masthead .masthead-inner{box-sizing:border-box;width:min(100%,69rem);padding-inline:clamp(1.125rem,4vw,2.5rem);margin-inline:auto;min-height:4.55rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+#portfolio-masthead .masthead-brand{font-family:Newsreader,Georgia,serif;font-size:clamp(1.2rem,3vw,1.5rem);font-weight:600;color:#202b33;line-height:1.1;text-decoration:none}
+#portfolio-masthead .masthead-menu{position:relative;flex:none;margin:0;padding:0;border:0}
+#portfolio-masthead summary{box-sizing:border-box;display:grid;place-items:center;list-style:none;width:2.75rem;height:2.75rem;cursor:pointer;border-radius:.25rem;color:#202b33;background:transparent}
+#portfolio-masthead summary::-webkit-details-marker{display:none}
+#portfolio-masthead summary:hover,#portfolio-masthead [open] summary{background:#f1f5f7;color:#245672}
+#portfolio-masthead nav{box-sizing:border-box;position:absolute;top:calc(100% + .45rem);right:0;display:block;width:min(15rem,calc(100vw - 2.25rem));padding:.3rem;margin:0;border:1px solid #d3dde3;border-radius:.25rem;background:#fcfcfb;box-shadow:0 .65rem 1.5rem rgb(32 43 51 / .1)}
+#portfolio-masthead details:not([open]) nav{display:none}
+#portfolio-masthead nav a{box-sizing:border-box;display:flex;align-items:center;min-height:2.75rem;padding:.45rem .8rem;border-left:2px solid transparent;color:#202b33;font:400 .9375rem/1.5 Inter,system-ui,sans-serif;text-decoration:none}
+#portfolio-masthead nav a:is(:hover,:focus-visible,[aria-current]){background:#f1f5f7;color:#245672}
+#portfolio-masthead nav a[aria-current]{border-left-color:#245672;font-weight:600}
+#portfolio-masthead :focus-visible{outline:2px solid #245672;outline-offset:2px}
+@media(max-width:560px){#portfolio-masthead .masthead-inner{min-height:4.15rem}}

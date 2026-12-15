@@ -6,7 +6,7 @@ metadata and original content are retained. No site-wide framework is required.
 ## Publish a weekly pack item
 
 1. Read the completed pack in the task “Weekly content pack for Sayon Pramanik”
-   (conversation `6a6af761-4458-83ed-b79d-8e7975f11945`). Record its delivery date.
+   and record its delivery date. Do not add conversation identifiers to the public repository.
 2. Select substantive research reflections or verified academic updates. Do not
    copy hashtags, platform instructions, backlink tasks or uncompleted plans as news.
    Do not turn an outline into a claim that research has been completed.
@@ -19,8 +19,7 @@ metadata and original content are retained. No site-wide framework is required.
    publication and website publication must remain distinct. Label reflections
    and work in progress accurately. Do not expose private research or editorial work.
 5. Run `python3 scripts/build_updates.py` then `python3 scripts/check_site.py`.
-   The builder refreshes news pages, their RSS feed, the homepage preview and both
-   sitemaps. It preserves the existing Writing feed at `/feed.xml`.
+   The builder refreshes news pages, their RSS feed and both sitemaps. It preserves the existing Writing feed at `/feed.xml`. The homepage focuses on research and Field Notes.
 6. Review the diff and rendered pages on mobile and desktop. Commit all source
    and generated changes together; publish to `main` without force-pushing.
    Check deployment and live URLs before reporting success.
@@ -38,8 +37,9 @@ Do not infer endorsements from a syllabus citation. Do not invent publication
 ## Templates
 
 `templates/page.html` preserves the site's typography, colours, navigation and
-footer for generated pages. Existing pages remain hand-maintained. If global
-navigation changes, update those pages and the template together.
+footer for generated pages. The shared dropdown markup is also stored in
+`templates/masthead.html` for regenerated pages. If global navigation changes,
+update both the static pages and the dropdown template.
 The footer discloses: “Maintained with assistance from AI agents.”
 
 ## Initial source verification — 24 September 2026
